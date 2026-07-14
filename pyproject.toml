@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "computer-vision-toolkit"
+version = "0.1.0"
+description = "Computer Vision Toolkit built with OpenCV and Matplotlib"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "Koosha Sabzevari", email = "kusha.sabzevari@gmail.com"}
+]
+license = {text = "MIT"}
+
+dependencies = [
+    "opencv-python>=4.9.0",
+    "matplotlib>=3.7.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "ipython>=8.0.0",
+    "ipykernel>=6.0.0",
+    "black>=23.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/koosha1997/computer-vision-toolkit"
+Bug-Tracker = "https://github.com/koosha1997/computer-vision-toolkit/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
